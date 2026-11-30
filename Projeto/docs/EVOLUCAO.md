@@ -16,6 +16,9 @@ A decisão foi evoluir o projeto para uma **aplicação fullstack profissional**
 
 ---
 
+<img src="../../Aulas/images/med.png" height="600px">
+<img src="../../Aulas/images/alert.png" height="326px">  <img src="../../Aulas/images/rem.png" height="326px">
+
 ## 🔄 O que mudou
 
 ### Console App → Aplicação Fullstack
@@ -67,6 +70,7 @@ exception/
 ### 4. Documentação com Swagger/OpenAPI
 
 Acesse em: `http://localhost:8080/swagger-ui/index.html`
+<img src="../../Aulas/images/swagger.png" height="450px">
 
 ### 5. Testes automatizados (33 testes)
 

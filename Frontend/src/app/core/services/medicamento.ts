@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class MedicamentoService {
 
-  private apiUrl = 'http://localhost:8080/medicamentos';
+  private apiUrl = 'http://localhost:8081/medicamentos';
 
   constructor(private http: HttpClient) {}
 

@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class RegistroService {
 
-  private apiUrl = 'http://localhost:8080/registros';
+  private apiUrl = 'http://localhost:8081/registros';
 
   constructor(private http: HttpClient) {}
 

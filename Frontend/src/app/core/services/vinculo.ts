@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class VinculoService {
 
-  private apiUrl = 'http://localhost:8080/vinculos';
+  private apiUrl = 'http://localhost:8081/vinculos';
 
   constructor(private http: HttpClient) {}
 

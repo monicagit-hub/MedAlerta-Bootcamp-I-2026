@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class HorarioService {
 
-  private apiUrl = 'http://localhost:8080/horarios';
+  private apiUrl = 'http://localhost:8081/horarios';
 
   constructor(private http: HttpClient) {}
 

@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class AlertaService {
 
-  private apiUrl = 'http://localhost:8080/alertas';
+  private apiUrl = 'http://localhost:8081/alertas';
 
   constructor(private http: HttpClient) {}
 
