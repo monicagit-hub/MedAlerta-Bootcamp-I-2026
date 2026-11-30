@@ -17,7 +17,7 @@ A decisão foi evoluir o projeto para uma **aplicação fullstack profissional**
 ---
 
 <img src="../../Aulas/images/med.png" height="600px">
-<img src="../../Aulas/images/alert.png" height="326px">  <img src="../../Aulas/images/rem.png" height="326px">
+<img src="../../Aulas/images/alert.png" height="600px">  <img src="../../Aulas/images/rem.png" height="600px">
 
 ## 🔄 O que mudou
 
